@@ -1,0 +1,78 @@
+﻿[dotenv@17.3.1] injecting env (8) from .env -- tip: ≡ƒöÉ prevent building .env in docker: https://dotenvx.com/prebuild
+node : 
+E:\Downloads\Smart 
+Agriculture Platform 
+for Nepali Terai Farm
+er\backend\routes\mar
+ketRoutes.js:7
+At line:1 char:1
++ node server.js 
+2>&1 | Out-File 
+-FilePath 
+startup_error.txt 
+-Encoding  ...
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (E:\Down   
+ loads\Sm...rketR    
+outes.js:7:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+router.get('/today', 
+getTodayPrices);
+                     
+^
+
+ReferenceError: 
+getTodayPrices is 
+not defined
+    at 
+Object.<anonymous> 
+(E:\Downloads\Smart 
+Agriculture Platform 
+for Nepali Terai Farm
+er\backend\routes\mar
+ketRoutes.js:7:22)
+    at 
+Module._compile (node
+:internal/modules/cjs
+/loader:1546:14)
+    at Object..js (no
+de:internal/modules/c
+js/loader:1698:10)
+    at Module.load (n
+ode:internal/modules/
+cjs/loader:1303:32)
+    at 
+Function._load (node:
+internal/modules/cjs/
+loader:1117:12)
+    at TracingChannel
+.traceSync (node:diag
+nostics_channel:322:1
+4)
+    at 
+wrapModuleLoad (node:
+internal/modules/cjs/
+loader:218:24)
+    at 
+Module.require (node:
+internal/modules/cjs/
+loader:1325:12)
+    at require (node:
+internal/modules/help
+ers:136:16)
+    at 
+Object.<anonymous> 
+(E:\Downloads\Smart 
+Agriculture Platform 
+for Nepali Terai Farm
+er\backend\server.js:
+13:22)
+
+Node.js v23.3.0

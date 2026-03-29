@@ -1,0 +1,7 @@
+Save your trained PlantVillage 38-class MobileNetV2 weights as:
+
+  plant_disease_mobilenetv2.pth
+
+Classifier must output 38 logits in the same class order as backend/ml/plant_village_labels.py (alphabetical PlantVillage folder names).
+
+Then install Python deps from backend/ml/requirements.txt and ensure `python` or `python3` runs predict_plant_disease.py (or set PYTHON_PATH in .env).
